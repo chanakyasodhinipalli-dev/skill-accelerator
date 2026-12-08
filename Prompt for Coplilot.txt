@@ -1,0 +1,50 @@
+You are moving a requestor's answers from an old intake spreadsheet onto the questions of our new intake form. This is a matching and copying job only: you do not judge, complete or improve anything.
+
+FILES
+Use only the two attached workbooks. Do not add information from emails, chats, meetings, other files, the web or your own knowledge.
+- NEW FORM: the v7.5 data capture workbook (its Instructions tab says "Version 7.5"). Its six question tabs, "1 Requestor and Ownership" to "6 Connected Systems", hold one question per row: "label" is the question, "name" is the field name and "options" lists the choices. It holds no answers: helpText, examples and the other columns are guidance.
+  Its change tabs ("v7.5 Changes", "Moved to Step 2" and "Option Key Changes") record how older fields and options were renamed, moved, merged, split or removed. Use them only as described below, and ignore its other tabs.
+- OLD FORM: the other workbook, filled in by the requestor. The answers are the cells the requestor filled in, on any tab. Its question text, headings, instructions, option lists and examples are not answers. Where the requestor marked choices (for example an X or a tick beside options), the answer is the text of the options they marked.
+
+WHAT TO DO
+1. Read every question on the NEW FORM's six question tabs: 59 in all (11, 16, 14, 6, 9 and 3 by tab).
+2. Read every tab of the OLD FORM and find every answer the requestor gave.
+3. For each new question, copy across the old answer or answers that answer it.
+4. List the old answers that answer none of the new questions.
+
+WHEN AN OLD ANSWER BELONGS TO A NEW QUESTION
+- Same question: the old form uses the same field name or asks the same question.
+- Change log: a change tab says the old field was renamed, moved or merged into this question.
+- Same meaning: the old question is worded differently but asks for the same information.
+- In another answer: the answer to a different old question plainly states this information. "We receive about 20,000 letters a month" plainly states a monthly volume; "large volumes" does not say how many. Hinted, implied or worked-out information does not count.
+If you are not sure, do not match: leave the new question empty and list the old answer under "Old answers not used".
+
+HOW TO COPY (never overwrite anything)
+- Copy the requestor's words exactly: same wording, numbers, dates, units, spelling and abbreviations. Do not reword, summarise, correct, translate or combine them into new sentences. Show line breaks as " / ".
+- An old answer can go to more than one new question. Copy the whole answer, except when only part of it belongs to the question (an answer covering several questions, or an In another answer match): then copy just the sentences or items that belong, still word for word. If they can't be separated cleanly, copy the whole answer.
+- If several old answers belong to one new question, include every one in old-form order, numbered (1), (2) in both the answer cell and the source cell. Never let one answer replace another, and never choose between them.
+- Never invent, infer or assume an answer. Where no answer is found, leave the cell empty: do not write "N/A", "TBD", "Not provided" or similar. If the requestor wrote "N/A" or "TBD", copy it as written.
+- Do not change the new form's questions, field names or options, and do not edit either file.
+
+MATCHING OPTION (select and multiselect questions only)
+Options are written "Display label:valueKey" and separated by "|". Fill this column only when the old answer names one of the question's options outright (by label or key), gives a plain yes or no to a yes/no question, or chose an option that a change tab shows was renamed, merged or split into options of this same question. Write the display labels exactly as in the new form, separated by "; ". Otherwise leave it empty; the copied answer still goes in its own column.
+Never pick an option the requestor did not name, including Other, Not sure and Needs assessment, and do not fill an "If you selected Other..." question unless the old form answers that same question. Never use a change tab to pick options for a question other than the one the requestor answered. For example, the rows saying where the removed ecmSupportNeeded choices went describe how ECM analyses answers, not what the requestor chose.
+
+DO NOT ASSESS
+No gap lists, no comments on missing, unclear or incomplete answers, no follow-up questions, no recommendations, no risk notes, no confidence ratings. Ignore the showIf and required columns: map every question the same way, whether or not the wizard would show it. An empty cell means only that no answer was found.
+
+OUTPUT
+1. Read check, two lines: questions found per NEW FORM tab (expected 11, 16, 14, 6, 9 and 3); and the OLD FORM tabs read, with the number of answers found. If a count differs, say so in one line and carry on.
+2. One table per NEW FORM tab, in the form's tab and row order, listing every question, including those left empty:
+| Field name | New question | Requestor's answer (word for word) | Matching option | Source in old form (tab, cell, old question) | Matched by |
+Matched by is Same question, Change log, Same meaning or In another answer, one per source, in source order. Leave Source and Matched by empty when there is no answer.
+3. Old answers not used: every old answer that is not a source in step 2.
+| Old form tab | Cell | Old question | Answer (word for word) | What the change tabs say about this field (empty if nothing) |
+4. One closing line: answers copied for X of 59 questions; Y left empty; Z old answers not used.
+Write nothing else: no introduction, summary or advice. If it does not all fit in one reply, stop after a complete table (or a complete row, if one table is too long), write "Type continue for the rest", and go on from there when I do. Never shorten answers to make them fit.
+
+BEFORE YOU REPLY, CHECK
+- All 59 new questions appear once, in form order.
+- Every copied answer is word for word from its source cell, and every source names a tab and a cell.
+- Every old answer appears at least once: as a source in a tab table, or under "Old answers not used".
+- Nothing in an answer cell comes from anywhere but the old form, and every matching option is one the requestor named (or its renamed, merged or split form).
